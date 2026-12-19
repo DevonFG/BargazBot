@@ -19,6 +19,12 @@ specific platform to have new content. In cases like that, the untested feature 
 Additional Note: Error versions can have beta, dev, and release version
 before and afterwards due to the multi-use of the version type.
 
+## v26.13.0-dev.1 - Dec 18
+- Added development branch
+- Changed .gitignore
+  - Excludes everything by default with exceptions listed
+  - Additional exclusions listed just in case
+
 ## v26.12.0 - Nov 25
 - /help and /dm-help has been alphabetized with some commands pinned at the top and been fixed to be able to list multiple pages when needed
 - Feature config has a new menu with 3 features per page and 2 control rows, new current status indicators, and proper viewable definitions while configuration is in process
